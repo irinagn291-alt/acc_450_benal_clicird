@@ -1,0 +1,1 @@
+football,tactics,logic,passing,striker,grid,daily,one-two,press,fixtures
